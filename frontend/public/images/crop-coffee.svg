@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" fill="none">
+  <rect width="640" height="420" fill="#F5F2EB"/>
+  <circle cx="140" cy="110" r="110" fill="#DCFCE7" opacity="0.75"/>
+  <!-- Burlap Bag -->
+  <path d="M200 170 C185 250 180 340 220 365 L420 365 C460 340 455 250 440 170 Z" fill="#C29B6B"/>
+  <path d="M218 170 Q320 198 422 170 L404 138 Q320 156 236 138 Z" fill="#9E774B"/>
+  <!-- Coffee Beans -->
+  <g fill="#451A03">
+    <ellipse cx="280" cy="146" rx="22" ry="14" transform="rotate(-18 280 146)"/>
+    <ellipse cx="322" cy="140" rx="24" ry="15" transform="rotate(10 322 140)"/>
+    <ellipse cx="362" cy="148" rx="22" ry="14" transform="rotate(-12 362 148)"/>
+    <ellipse cx="300" cy="160" rx="20" ry="13" transform="rotate(24 300 160)" fill="#78350F"/>
+    <ellipse cx="342" cy="162" rx="20" ry="13" transform="rotate(-22 342 162)" fill="#78350F"/>
+  </g>
+  <!-- Estate Coffee Leaves -->
+  <path d="M150 225 C175 165 235 162 248 205 C215 228 175 232 150 225 Z" fill="#15803D"/>
+  <path d="M490 225 C465 165 405 162 392 205 C425 228 465 232 490 225 Z" fill="#166534"/>
+</svg>

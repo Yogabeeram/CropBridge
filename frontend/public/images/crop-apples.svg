@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" fill="none">
+  <rect width="640" height="420" fill="#F6FAF5"/>
+  <circle cx="495" cy="100" r="115" fill="#FEE2E2" opacity="0.65"/>
+  <!-- Crate -->
+  <rect x="145" y="235" width="350" height="130" rx="14" fill="#92400E"/>
+  <rect x="145" y="264" width="350" height="18" fill="#B45309"/>
+  <rect x="145" y="312" width="350" height="18" fill="#B45309"/>
+  <!-- Apples -->
+  <circle cx="235" cy="205" r="52" fill="#DC2626"/>
+  <circle cx="320" cy="190" r="56" fill="#EF4444"/>
+  <circle cx="405" cy="208" r="50" fill="#B91C1C"/>
+  <!-- Highlights & Leaves -->
+  <ellipse cx="305" cy="168" rx="14" ry="8" transform="rotate(-30 305 168)" fill="#FCA5A5" opacity="0.5"/>
+  <path d="M320 135 Q324 115 332 108" stroke="#78350F" stroke-width="5" stroke-linecap="round"/>
+  <path d="M324 124 C345 106 375 112 380 132 C360 142 338 138 324 124 Z" fill="#16A34A"/>
+  <path d="M235 154 C252 134 278 138 282 156 C265 164 248 162 235 154 Z" fill="#15803D"/>
+</svg>

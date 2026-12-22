@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+
+# Build, test, and tool output
+dist/
+build/
+coverage/
+.nyc_output/
+.cache/
+.vite/
+
+# Environment files (keep examples)
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*.pid
+*.pid.lock
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+*.mdb
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.crt
+*.cer
+*.cert
+*.der
+
+# Operating-system files
+.DS_Store
+Thumbs.db

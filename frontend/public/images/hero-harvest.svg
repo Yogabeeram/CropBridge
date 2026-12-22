@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 580" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF7F0"/>
+      <stop offset="60%" stop-color="#ECFDF5"/>
+      <stop offset="100%" stop-color="#D1FAE5"/>
+    </linearGradient>
+    <linearGradient id="hill1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#15803D"/>
+      <stop offset="100%" stop-color="#14532D"/>
+    </linearGradient>
+    <linearGradient id="hill2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22C55E" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#166534"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="580" rx="28" fill="url(#sky)"/>
+  <circle cx="620" cy="128" r="64" fill="url(#sun)" opacity="0.88"/>
+  <circle cx="620" cy="128" r="96" fill="#FDE68A" opacity="0.24"/>
+
+  <!-- Distant hills -->
+  <path d="M0 320 C160 250 320 270 480 310 C620 345 710 285 800 300 L800 580 L0 580 Z" fill="#A7F3D0"/>
+  <path d="M0 365 C190 315 360 390 540 340 C660 308 740 335 800 355 L800 580 L0 580 Z" fill="url(#hill2)"/>
+  <path d="M0 420 C210 375 390 450 610 400 C700 380 760 405 800 420 L800 580 L0 580 Z" fill="url(#hill1)"/>
+
+  <!-- Crop rows -->
+  <path d="M40 560 Q220 465 420 450" stroke="#4ADE80" stroke-width="5" stroke-linecap="round" opacity="0.45"/>
+  <path d="M120 570 Q310 475 510 455" stroke="#4ADE80" stroke-width="5" stroke-linecap="round" opacity="0.45"/>
+  <path d="M220 575 Q410 485 620 455" stroke="#4ADE80" stroke-width="5" stroke-linecap="round" opacity="0.45"/>
+  <path d="M350 575 Q520 495 730 460" stroke="#4ADE80" stroke-width="5" stroke-linecap="round" opacity="0.35"/>
+
+  <!-- Barn / Cooperative Depot -->
+  <g transform="translate(115 245)">
+    <polygon points="85,0 170,54 0,54" fill="#14532D"/>
+    <rect x="14" y="54" width="142" height="92" rx="4" fill="#FFFFFF" stroke="#D6D3D1" stroke-width="2"/>
+    <rect x="64" y="84" width="42" height="62" rx="3" fill="#15803D"/>
+    <path d="M64 84 L106 146 M106 84 L64 146" stroke="#DCFCE7" stroke-width="2.5"/>
+    <rect x="28" y="76" width="22" height="22" rx="3" fill="#ECFDF5" stroke="#15803D" stroke-width="2"/>
+    <rect x="120" y="76" width="22" height="22" rx="3" fill="#ECFDF5" stroke="#15803D" stroke-width="2"/>
+  </g>
+
+  <!-- Harvest Crates in Foreground -->
+  <g transform="translate(465 385)">
+    <!-- Crate 1 -->
+    <rect x="0" y="34" width="146" height="84" rx="10" fill="#B45309"/>
+    <rect x="0" y="48" width="146" height="12" fill="#D97706"/>
+    <rect x="0" y="76" width="146" height="12" fill="#D97706"/>
+    <!-- Produce -->
+    <circle cx="32" cy="30" r="20" fill="#EF4444"/>
+    <circle cx="68" cy="24" r="22" fill="#F59E0B"/>
+    <circle cx="108" cy="30" r="20" fill="#16A34A"/>
+    <circle cx="50" cy="14" r="16" fill="#22C55E"/>
+    <circle cx="90" cy="14" r="16" fill="#DC2626"/>
+  </g>
+
+  <!-- Wheat Stalks Accent -->
+  <g transform="translate(650 355)" stroke="#FDE68A" stroke-width="4" stroke-linecap="round">
+    <path d="M25 140 Q32 70 48 15"/>
+    <ellipse cx="42" cy="30" rx="7" ry="12" transform="rotate(-25 42 30)" fill="#FCD34D" stroke="none"/>
+    <ellipse cx="52" cy="45" rx="7" ry="12" transform="rotate(25 52 45)" fill="#FBBF24" stroke="none"/>
+    <ellipse cx="36" cy="56" rx="7" ry="12" transform="rotate(-25 36 56)" fill="#FCD34D" stroke="none"/>
+    <ellipse cx="47" cy="72" rx="7" ry="12" transform="rotate(25 47 72)" fill="#FBBF24" stroke="none"/>
+  </g>
+
+  <!-- Floating Trust Leaf Emblem -->
+  <g transform="translate(68 78)">
+    <rect width="188" height="58" rx="16" fill="#FFFFFF" opacity="0.95"/>
+    <circle cx="30" cy="29" r="16" fill="#DCFCE7"/>
+    <path d="M23 33 C23 23 33 20 39 21 C38 30 33 36 23 33 Z" fill="#15803D"/>
+    <rect x="58" y="17" width="96" height="8" rx="4" fill="#14532D"/>
+    <rect x="58" y="33" width="68" height="7" rx="3.5" fill="#86EFAC"/>
+  </g>
+</svg>

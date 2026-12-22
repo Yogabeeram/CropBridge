@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" fill="none">
+  <rect width="640" height="420" fill="#FDF8EC"/>
+  <circle cx="150" cy="95" r="110" fill="#FEF3C7" opacity="0.8"/>
+  <circle cx="515" cy="340" r="110" fill="#DCFCE7" opacity="0.7"/>
+  <!-- Woven Basket -->
+  <path d="M150 230 L490 230 L450 365 L190 365 Z" fill="#B45309"/>
+  <ellipse cx="320" cy="230" rx="170" ry="26" fill="#D97706"/>
+  <!-- Alphonso Mangoes -->
+  <ellipse cx="245" cy="195" rx="54" ry="42" transform="rotate(-20 245 195)" fill="#F59E0B"/>
+  <ellipse cx="325" cy="175" rx="58" ry="44" transform="rotate(12 325 175)" fill="#FBBF24"/>
+  <ellipse cx="400" cy="200" rx="52" ry="40" transform="rotate(-10 400 200)" fill="#EA580C" opacity="0.9"/>
+  <ellipse cx="290" cy="215" rx="48" ry="36" fill="#F59E0B"/>
+  <!-- Leaves -->
+  <path d="M210 148 C235 120 275 122 288 148 C260 162 228 160 210 148 Z" fill="#15803D"/>
+  <path d="M362 146 C388 118 424 125 432 152 C404 162 378 158 362 146 Z" fill="#16A34A"/>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" fill="none">
+  <rect width="640" height="420" fill="#FAF5E6"/>
+  <circle cx="520" cy="95" r="120" fill="#FDE68A" opacity="0.35"/>
+  <circle cx="110" cy="360" r="140" fill="#DCFCE7" opacity="0.55"/>
+  <!-- Burlap Sack -->
+  <path d="M200 175 C185 250 175 340 215 365 L425 365 C465 340 455 250 440 175 Z" fill="#C89B62"/>
+  <path d="M220 175 C270 198 370 198 420 175 L402 140 C360 154 280 154 238 140 Z" fill="#A67843"/>
+  <rect x="236" y="166" width="168" height="14" rx="7" fill="#15803D"/>
+  <!-- Golden Wheat Grains -->
+  <ellipse cx="320" cy="146" rx="82" ry="26" fill="#F59E0B"/>
+  <ellipse cx="320" cy="138" rx="70" ry="20" fill="#FBBF24"/>
+  <!-- Wheat Stalks -->
+  <g stroke="#B45309" stroke-width="4" stroke-linecap="round">
+    <path d="M165 365 Q145 220 175 95"/>
+    <path d="M475 365 Q495 220 465 95"/>
+  </g>
+  <g fill="#F59E0B">
+    <ellipse cx="164" cy="112" rx="10" ry="18" transform="rotate(-25 164 112)"/>
+    <ellipse cx="182" cy="132" rx="10" ry="18" transform="rotate(25 182 132)"/>
+    <ellipse cx="158" cy="148" rx="10" ry="18" transform="rotate(-25 158 148)"/>
+    <ellipse cx="176" cy="168" rx="10" ry="18" transform="rotate(25 176 168)"/>
+    <ellipse cx="476" cy="112" rx="10" ry="18" transform="rotate(25 476 112)"/>
+    <ellipse cx="458" cy="132" rx="10" ry="18" transform="rotate(-25 458 132)"/>
+    <ellipse cx="482" cy="148" rx="10" ry="18" transform="rotate(25 482 148)"/>
+    <ellipse cx="464" cy="168" rx="10" ry="18" transform="rotate(-25 464 168)"/>
+  </g>
+</svg>

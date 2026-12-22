@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" fill="none">
+  <rect width="640" height="420" fill="#FCF7E8"/>
+  <circle cx="145" cy="115" r="105" fill="#FEF08A" opacity="0.5"/>
+  <circle cx="515" cy="325" r="120" fill="#DCFCE7" opacity="0.65"/>
+  <!-- Woven Mat -->
+  <ellipse cx="320" cy="285" rx="190" ry="60" fill="#D97706" opacity="0.35"/>
+  <!-- Turmeric Fingers -->
+  <g fill="#D97706">
+    <rect x="175" y="210" width="135" height="38" rx="19" transform="rotate(-14 175 210)"/>
+    <rect x="245" y="185" width="150" height="42" rx="21" transform="rotate(8 245 185)" fill="#F59E0B"/>
+    <rect x="330" y="220" width="135" height="38" rx="19" transform="rotate(-8 330 220)" fill="#B45309"/>
+    <rect x="215" y="252" width="145" height="40" rx="20" transform="rotate(5 215 252)" fill="#FBBF24"/>
+  </g>
+  <!-- Turmeric Bowl -->
+  <path d="M405 268 C405 320 495 320 495 268 Z" fill="#14532D"/>
+  <ellipse cx="450" cy="268" rx="45" ry="16" fill="#F59E0B"/>
+  <!-- Green Leaf -->
+  <path d="M165 180 C190 120 250 115 265 162 C230 185 190 190 165 180 Z" fill="#15803D"/>
+</svg>
