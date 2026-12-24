@@ -7,7 +7,7 @@ import { authenticate } from '../middleware/auth.js';
 
 const router = Router();
 
-const loginLimiter = rateLimit({
+export const loginLimiter = rateLimit({
   windowMs: 15 * 60 * 1000,
   limit: 5,
   standardHeaders: 'draft-8',
@@ -20,7 +20,7 @@ const loginLimiter = rateLimit({
   },
 });
 
-const registrationLimiter = rateLimit({
+export const registrationLimiter = rateLimit({
   windowMs: 15 * 60 * 1000,
   limit: 10,
   standardHeaders: 'draft-8',

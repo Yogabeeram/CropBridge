@@ -2,6 +2,7 @@ import http from 'node:http';
 import app from './app.js';
 import { connectDB, disconnectDB } from './config/db.js';
 import { env, validateEnv } from './config/env.js';
+import { listenHttpServer } from './config/http-server.js';
 import { initSocket } from './config/socket.js';
 import { seedDefaultUsers } from './utils/seedUsers.js';
 
@@ -35,7 +36,7 @@ const startServer = async () => {
     const httpServer = http.createServer(app);
     initSocket(httpServer);
 
-    server = httpServer.listen(env.port, () => {
+    server = listenHttpServer(httpServer, env.port, () => {
       console.info(
         `[Server] CropBridge backend listening on http://localhost:${env.port} (${env.nodeEnv})`
       );

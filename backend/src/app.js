@@ -14,6 +14,13 @@ const app = express();
 
 const allowedOrigins = env.clientOrigins;
 
+export const configureProxyTrust = (application, isProduction) => {
+  // Render is one trusted proxy hop. Do not use true or trust arbitrary chains.
+  application.set('trust proxy', isProduction ? 1 : false);
+};
+
+configureProxyTrust(app, env.isProduction);
+
 app.use(
   helmet({
     crossOriginResourcePolicy: { policy: 'cross-origin' },
