@@ -2,6 +2,21 @@
 
 **CropBridge** is a production-style full-stack web application that connects farmers directly with buyers without middlemen.
 
+## Live Demo
+
+- **Frontend:** [https://crop-bridge-theta.vercel.app/](https://crop-bridge-theta.vercel.app/)
+- **Backend API:** [https://cropbridge-6sat.onrender.com/](https://cropbridge-6sat.onrender.com/)
+- **Backend Health Check:** [https://cropbridge-6sat.onrender.com/api/health](https://cropbridge-6sat.onrender.com/api/health)
+
+The payment system is simulated for educational demonstration. Mock payments are disabled in production, and no real payment gateway is integrated.
+
+## Deployment Architecture
+
+- **Frontend:** Vercel
+- **Backend:** Render
+- **Database:** MongoDB Atlas
+- **Image storage:** Cloudinary
+
 ## Tech Stack
 
 - **Frontend:** React.js, Vite, Tailwind CSS, React Router, Axios, Socket.IO Client, Lucide Icons
@@ -120,7 +135,7 @@ VITE_SOCKET_URL=http://localhost:5000
 VITE_APP_NAME=CropBridge
 ```
 
-## Running the Application
+## Local Development / Running the Application
 
 Open two terminals from the project root:
 
@@ -230,7 +245,7 @@ Before deployment:
 7. Keep `.env` files out of source control and use the hosting platform's secret manager.
 8. Confirm the mock payment gateway remains disabled in production (`NODE_ENV=production`) and do not expose real payment credentials or card data.
 
-CropBridge is not deployed by this repository workflow. Deployment should be performed only after the release environment and secrets have been reviewed.
+CropBridge is deployed on Vercel (frontend) and Render (backend), with MongoDB Atlas for data storage and Cloudinary for production crop images. Deployment changes should continue to be performed only after the release environment and secrets have been reviewed.
 
 ## Farmer Crop Management & Marketplace API
 
